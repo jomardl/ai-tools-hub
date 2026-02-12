@@ -1,0 +1,67 @@
+{
+  "slug": "convertkit",
+  "name": "ConvertKit",
+  "tagline": "Email marketing built for creators",
+  "description": "ConvertKit (now Kit) is an email marketing platform designed for creators, bloggers, and online businesses. Features visual automations, landing pages, and commerce tools.",
+  "logo": "/images/tools/convertkit.svg",
+  "url": "https://convertkit.com",
+  "affiliateId": "convertkit",
+  "category": "email",
+  "pricing": [
+    {
+      "plan": "Newsletter",
+      "price": 0,
+      "features": ["Up to 10,000 subscribers", "Unlimited emails", "Landing pages", "Basic automations"],
+      "recommended": false
+    },
+    {
+      "plan": "Creator",
+      "price": 25,
+      "annual": 20,
+      "features": ["Everything free", "Automated sequences", "Visual automations", "Third-party integrations"],
+      "recommended": true
+    },
+    {
+      "plan": "Creator Pro",
+      "price": 50,
+      "annual": 40,
+      "features": ["Everything Creator", "Subscriber scoring", "Advanced reporting", "Newsletter referral system"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "Visual email automations",
+    "Landing page builder",
+    "Subscriber tagging & segments",
+    "Commerce & digital products",
+    "Creator Network",
+    "A/B testing",
+    "RSS-to-email",
+    "Integrations (Zapier, WordPress, etc.)",
+    "Newsletter referral system",
+    "Subscriber scoring"
+  ],
+  "bestFor": ["writers", "agencies", "developers", "real-estate"],
+  "useCases": [
+    "Newsletter creation",
+    "Email automation sequences",
+    "Digital product sales",
+    "Lead magnet delivery",
+    "Course launch emails",
+    "Subscriber engagement"
+  ],
+  "rating": 4.4,
+  "pros": [
+    "Generous free tier (10K subscribers)",
+    "Excellent visual automation builder",
+    "Creator-focused features",
+    "Clean, simple interface"
+  ],
+  "cons": [
+    "Limited email design templates",
+    "Reporting could be more detailed",
+    "No built-in CRM",
+    "Gets expensive at scale"
+  ],
+  "lastUpdated": "2026-02-01"
+}

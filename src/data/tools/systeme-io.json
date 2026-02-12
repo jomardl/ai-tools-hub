@@ -1,0 +1,67 @@
+{
+  "slug": "systeme-io",
+  "name": "Systeme.io",
+  "tagline": "All-in-one marketing platform for entrepreneurs",
+  "description": "Systeme.io is an all-in-one online business platform combining sales funnels, email marketing, course hosting, website building, and affiliate management at an extremely competitive price.",
+  "logo": "/images/tools/systeme-io.svg",
+  "url": "https://systeme.io",
+  "affiliateId": "systeme-io",
+  "category": "marketing",
+  "pricing": [
+    {
+      "plan": "Free",
+      "price": 0,
+      "features": ["2000 contacts", "3 sales funnels", "1 course", "Unlimited emails"],
+      "recommended": false
+    },
+    {
+      "plan": "Startup",
+      "price": 27,
+      "annual": 22,
+      "features": ["5000 contacts", "10 funnels", "5 courses", "A/B testing"],
+      "recommended": true
+    },
+    {
+      "plan": "Webinar",
+      "price": 47,
+      "annual": 38,
+      "features": ["10000 contacts", "50 funnels", "20 courses", "Webinars"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "Sales funnel builder",
+    "Email marketing automation",
+    "Online course hosting",
+    "Website & blog builder",
+    "Affiliate program management",
+    "Payment processing",
+    "A/B testing",
+    "Webinar hosting",
+    "Deadline funnels",
+    "Membership sites"
+  ],
+  "bestFor": ["agencies", "writers", "real-estate"],
+  "useCases": [
+    "Sales funnel creation",
+    "Email marketing campaigns",
+    "Online course launches",
+    "Affiliate program setup",
+    "Membership site building",
+    "Webinar hosting"
+  ],
+  "rating": 4.1,
+  "pros": [
+    "Extremely affordable all-in-one",
+    "Generous free tier",
+    "40% lifetime affiliate commission",
+    "Simple to set up and use"
+  ],
+  "cons": [
+    "Less polished than dedicated tools",
+    "Limited design customization",
+    "Smaller integration ecosystem",
+    "Not ideal for enterprise"
+  ],
+  "lastUpdated": "2026-02-01"
+}

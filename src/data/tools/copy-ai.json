@@ -1,0 +1,67 @@
+{
+  "slug": "copy-ai",
+  "name": "Copy.ai",
+  "tagline": "AI-powered GTM platform for sales and marketing",
+  "description": "Copy.ai has evolved from an AI copywriting tool into a full go-to-market platform. It combines AI writing with workflow automation, lead enrichment, and sales prospecting.",
+  "logo": "/images/tools/copy-ai.svg",
+  "url": "https://www.copy.ai",
+  "affiliateId": "copy-ai",
+  "category": "marketing",
+  "pricing": [
+    {
+      "plan": "Free",
+      "price": 0,
+      "features": ["2,000 words/month", "90+ copywriting tools", "1 user"],
+      "recommended": false
+    },
+    {
+      "plan": "Starter",
+      "price": 49,
+      "annual": 36,
+      "features": ["Unlimited words", "Brand voices", "Workflows", "API access"],
+      "recommended": true
+    },
+    {
+      "plan": "Advanced",
+      "price": 249,
+      "annual": 186,
+      "features": ["Everything in Starter", "Workflow builder", "Lead enrichment", "CRM integration"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "AI copywriting (90+ tools)",
+    "Workflow automation",
+    "Brand voice training",
+    "Sales email generation",
+    "Lead enrichment",
+    "CRM integrations",
+    "Multi-language support",
+    "Chrome extension",
+    "API access",
+    "Team collaboration"
+  ],
+  "bestFor": ["writers", "agencies"],
+  "useCases": [
+    "Marketing copy",
+    "Sales outreach emails",
+    "Social media posts",
+    "Blog content",
+    "Ad copy",
+    "Product descriptions"
+  ],
+  "rating": 4.2,
+  "pros": [
+    "Free tier with decent limits",
+    "Excellent short-form copy",
+    "Powerful workflow automation",
+    "Great for sales teams"
+  ],
+  "cons": [
+    "Advanced plan is expensive",
+    "Long-form content not as strong",
+    "Steep learning curve for workflows",
+    "GTM features may overwhelm writers"
+  ],
+  "lastUpdated": "2026-02-01"
+}

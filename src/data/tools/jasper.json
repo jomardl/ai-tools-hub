@@ -1,0 +1,67 @@
+{
+  "slug": "jasper",
+  "name": "Jasper AI",
+  "tagline": "AI copilot for marketing teams",
+  "description": "Jasper is an AI writing platform designed for marketing teams and content creators. It offers brand voice training, campaign workflows, and 50+ writing templates.",
+  "logo": "/images/tools/jasper.svg",
+  "url": "https://www.jasper.ai",
+  "affiliateId": "jasper",
+  "category": "writing",
+  "pricing": [
+    {
+      "plan": "Creator",
+      "price": 49,
+      "annual": 39,
+      "features": ["1 brand voice", "SEO mode", "Browser extension", "50+ templates"],
+      "recommended": false
+    },
+    {
+      "plan": "Pro",
+      "price": 69,
+      "annual": 59,
+      "features": ["3 brand voices", "AI image generation", "Collaboration", "Priority support"],
+      "recommended": true
+    },
+    {
+      "plan": "Business",
+      "price": 0,
+      "features": ["Unlimited brand voices", "API access", "Custom workflows", "Dedicated support"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "Brand voice training",
+    "50+ content templates",
+    "Chrome extension",
+    "SEO optimization mode",
+    "AI image generation",
+    "Campaign workflows",
+    "Multi-language (29 languages)",
+    "Team collaboration",
+    "API access (Business)",
+    "Plagiarism checker"
+  ],
+  "bestFor": ["writers", "agencies"],
+  "useCases": [
+    "Blog post writing",
+    "Ad copy generation",
+    "Email marketing",
+    "Social media content",
+    "Product descriptions",
+    "Landing page copy"
+  ],
+  "rating": 4.5,
+  "pros": [
+    "Excellent brand voice matching",
+    "Wide template library",
+    "Strong team collaboration features",
+    "Good for long-form content"
+  ],
+  "cons": [
+    "Expensive for solo users",
+    "Output quality varies by template",
+    "Business pricing requires sales call",
+    "Learning curve for advanced features"
+  ],
+  "lastUpdated": "2026-02-01"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "cursor",
+  "name": "Cursor",
+  "tagline": "The AI-first code editor",
+  "description": "Cursor is a VS Code fork with deeply integrated AI capabilities. It offers AI code completion, chat-based editing, multi-file refactoring, and codebase-aware assistance.",
+  "logo": "/images/tools/cursor.svg",
+  "url": "https://www.cursor.com",
+  "affiliateId": "cursor",
+  "category": "coding",
+  "pricing": [
+    {
+      "plan": "Hobby",
+      "price": 0,
+      "features": ["2000 completions/month", "50 slow requests", "VS Code extensions"],
+      "recommended": false
+    },
+    {
+      "plan": "Pro",
+      "price": 20,
+      "annual": 16,
+      "features": ["Unlimited completions", "500 fast requests/month", "10 slow requests/day", "Max mode"],
+      "recommended": true
+    },
+    {
+      "plan": "Business",
+      "price": 40,
+      "annual": 32,
+      "features": ["Everything in Pro", "Admin dashboard", "SAML SSO", "Enforce privacy mode"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "AI code completion (Tab)",
+    "Chat-based code editing",
+    "Multi-file refactoring",
+    "Codebase indexing & search",
+    "Inline code generation",
+    "Terminal command AI",
+    "VS Code extension support",
+    "Privacy mode",
+    "Custom AI model selection",
+    "Git integration"
+  ],
+  "bestFor": ["developers"],
+  "useCases": [
+    "Code writing and completion",
+    "Bug fixing and debugging",
+    "Code refactoring",
+    "Documentation generation",
+    "Test writing",
+    "Learning new frameworks"
+  ],
+  "rating": 4.7,
+  "pros": [
+    "Best-in-class AI code completion",
+    "Understands full codebase context",
+    "Familiar VS Code interface",
+    "Excellent multi-file editing"
+  ],
+  "cons": [
+    "VS Code fork (not standalone)",
+    "Fast request limits on Pro",
+    "Can be resource-heavy",
+    "Privacy concerns with code indexing"
+  ],
+  "lastUpdated": "2026-02-01"
+}

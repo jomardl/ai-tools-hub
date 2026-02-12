@@ -1,0 +1,67 @@
+{
+  "slug": "writesonic",
+  "name": "Writesonic",
+  "tagline": "AI writer that creates SEO-optimized content",
+  "description": "Writesonic is an AI content creation platform focused on SEO-optimized articles, blog posts, and marketing copy. Features real-time data integration and factual content generation.",
+  "logo": "/images/tools/writesonic.svg",
+  "url": "https://writesonic.com",
+  "affiliateId": "writesonic",
+  "category": "writing",
+  "pricing": [
+    {
+      "plan": "Free",
+      "price": 0,
+      "features": ["10,000 words/month", "Basic templates", "1 user"],
+      "recommended": false
+    },
+    {
+      "plan": "Individual",
+      "price": 16,
+      "annual": 13,
+      "features": ["Unlimited words", "GPT-4 access", "Chatsonic", "Brand voice"],
+      "recommended": true
+    },
+    {
+      "plan": "Team",
+      "price": 33,
+      "annual": 25,
+      "features": ["Everything in Individual", "Team collaboration", "Priority support", "Custom templates"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "SEO-optimized article writer",
+    "Real-time data integration",
+    "Chatsonic (AI chat)",
+    "Brand voice customization",
+    "100+ content templates",
+    "Chrome extension",
+    "Multi-language (25+ languages)",
+    "Bulk content generation",
+    "API access",
+    "Factual content with citations"
+  ],
+  "bestFor": ["writers", "agencies", "developers"],
+  "useCases": [
+    "SEO blog posts",
+    "Product descriptions",
+    "Facebook & Google ads",
+    "Email sequences",
+    "Landing pages",
+    "Paraphrasing and rewriting"
+  ],
+  "rating": 4.3,
+  "pros": [
+    "Very affordable pricing",
+    "Free tier available",
+    "Strong SEO article generation",
+    "Real-time factual data"
+  ],
+  "cons": [
+    "UI can feel cluttered",
+    "Quality inconsistent on shorter content",
+    "Limited image generation",
+    "Customer support response times"
+  ],
+  "lastUpdated": "2026-02-01"
+}

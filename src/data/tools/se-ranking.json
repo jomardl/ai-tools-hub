@@ -1,0 +1,68 @@
+{
+  "slug": "se-ranking",
+  "name": "SE Ranking",
+  "tagline": "All-in-one SEO platform for growing businesses",
+  "description": "SE Ranking is a comprehensive SEO platform with rank tracking, site auditing, keyword research, competitor analysis, and AI-powered content tools at affordable pricing.",
+  "logo": "/images/tools/se-ranking.svg",
+  "url": "https://seranking.com",
+  "affiliateId": "se-ranking",
+  "category": "seo",
+  "pricing": [
+    {
+      "plan": "Essential",
+      "price": 55,
+      "annual": 44,
+      "features": ["500 keywords", "Site audit (40K pages)", "10 competitors", "AI writer"],
+      "recommended": false
+    },
+    {
+      "plan": "Pro",
+      "price": 109,
+      "annual": 87,
+      "features": ["2000 keywords", "Site audit (150K pages)", "20 competitors", "API access"],
+      "recommended": true
+    },
+    {
+      "plan": "Business",
+      "price": 239,
+      "annual": 191,
+      "features": ["5000 keywords", "Site audit (500K pages)", "40 competitors", "White-label reports"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "Rank tracking (daily updates)",
+    "Site audit",
+    "Keyword research",
+    "Competitor analysis",
+    "Backlink checker",
+    "On-page SEO checker",
+    "Content marketing tools",
+    "White-label reporting",
+    "Local SEO tools",
+    "API access"
+  ],
+  "bestFor": ["agencies", "developers"],
+  "useCases": [
+    "Keyword rank monitoring",
+    "Technical SEO audits",
+    "Competitor research",
+    "Client reporting",
+    "Local SEO management",
+    "Content optimization"
+  ],
+  "rating": 4.3,
+  "pros": [
+    "Much cheaper than Ahrefs/Semrush",
+    "Comprehensive feature set",
+    "Excellent white-label reports",
+    "30% lifetime recurring affiliate"
+  ],
+  "cons": [
+    "Smaller backlink database than competitors",
+    "UI less polished than Ahrefs",
+    "AI content tools still maturing",
+    "Keyword limits on lower plans"
+  ],
+  "lastUpdated": "2026-02-01"
+}

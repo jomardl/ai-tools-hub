@@ -1,0 +1,68 @@
+{
+  "slug": "midjourney",
+  "name": "Midjourney",
+  "tagline": "AI image generation for stunning visuals",
+  "description": "Midjourney is a leading AI image generation tool that creates high-quality, artistic images from text prompts. Popular for marketing visuals, social media content, and creative projects.",
+  "logo": "/images/tools/midjourney.svg",
+  "url": "https://www.midjourney.com",
+  "affiliateId": "midjourney",
+  "category": "design",
+  "pricing": [
+    {
+      "plan": "Basic",
+      "price": 10,
+      "annual": 8,
+      "features": ["200 images/month", "3 concurrent jobs", "General commercial use"],
+      "recommended": false
+    },
+    {
+      "plan": "Standard",
+      "price": 30,
+      "annual": 24,
+      "features": ["Unlimited relaxed", "15h fast GPU", "Stealth mode"],
+      "recommended": true
+    },
+    {
+      "plan": "Pro",
+      "price": 60,
+      "annual": 48,
+      "features": ["Unlimited relaxed", "30h fast GPU", "Stealth mode", "12 concurrent jobs"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "Text-to-image generation",
+    "Style and aesthetic control",
+    "Image upscaling",
+    "Variations and remixing",
+    "Pan and zoom",
+    "Custom style references",
+    "Aspect ratio control",
+    "Web interface",
+    "Commercial licensing",
+    "Community gallery"
+  ],
+  "bestFor": ["agencies", "real-estate", "writers"],
+  "useCases": [
+    "Marketing visuals",
+    "Social media imagery",
+    "Blog featured images",
+    "Property staging concepts",
+    "Brand identity exploration",
+    "Presentation graphics"
+  ],
+  "rating": 4.6,
+  "pros": [
+    "Best image quality in class",
+    "Consistent artistic style",
+    "Active community and inspiration",
+    "Fast generation times"
+  ],
+  "cons": [
+    "No free tier",
+    "Discord-based (learning curve)",
+    "Less control than Stable Diffusion",
+    "No direct affiliate program"
+  ],
+  "lastUpdated": "2026-02-01"
+}

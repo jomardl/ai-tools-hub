@@ -1,0 +1,74 @@
+{
+  "slug": "webflow",
+  "name": "Webflow",
+  "tagline": "Build professional websites visually, no code needed",
+  "description": "Webflow is a visual web development platform that combines design, CMS, and hosting. It gives designers the power of code without writing it, producing clean, production-ready sites.",
+  "logo": "/images/tools/webflow.svg",
+  "url": "https://webflow.com",
+  "affiliateId": "webflow",
+  "category": "design",
+  "pricing": [
+    {
+      "plan": "Starter",
+      "price": 0,
+      "features": ["2 pages", "Webflow.io subdomain", "1000 form submissions", "Staging only"],
+      "recommended": false
+    },
+    {
+      "plan": "Basic",
+      "price": 18,
+      "annual": 14,
+      "features": ["150 pages", "Custom domain", "25K monthly visits", "50GB bandwidth"],
+      "recommended": false
+    },
+    {
+      "plan": "CMS",
+      "price": 29,
+      "annual": 23,
+      "features": ["Everything Basic", "2000 CMS items", "Dynamic pages", "API access"],
+      "recommended": true
+    },
+    {
+      "plan": "Business",
+      "price": 49,
+      "annual": 39,
+      "features": ["Everything CMS", "10000 CMS items", "Form file uploads", "Ecommerce-ready"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "Visual drag-and-drop builder",
+    "Clean HTML/CSS output",
+    "CMS with dynamic content",
+    "Responsive design tools",
+    "Animations & interactions",
+    "Built-in hosting (fast CDN)",
+    "SEO controls",
+    "Form handling",
+    "Ecommerce features",
+    "Figma-to-Webflow plugin"
+  ],
+  "bestFor": ["developers", "agencies", "real-estate"],
+  "useCases": [
+    "Marketing websites",
+    "Portfolio sites",
+    "Blog and content sites",
+    "Client website projects",
+    "Landing pages",
+    "Small ecommerce stores"
+  ],
+  "rating": 4.5,
+  "pros": [
+    "Beautiful design freedom",
+    "Clean code output",
+    "Powerful CMS system",
+    "50% first-year affiliate commission"
+  ],
+  "cons": [
+    "Steep learning curve",
+    "Expensive for multiple sites",
+    "Limited backend functionality",
+    "CMS item limits per plan"
+  ],
+  "lastUpdated": "2026-02-01"
+}

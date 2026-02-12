@@ -1,0 +1,67 @@
+{
+  "slug": "surfer-seo",
+  "name": "Surfer SEO",
+  "tagline": "AI-powered SEO content optimization",
+  "description": "Surfer SEO is an AI content optimization platform that analyzes top-ranking pages and provides data-driven recommendations for creating content that ranks.",
+  "logo": "/images/tools/surfer-seo.svg",
+  "url": "https://surferseo.com",
+  "affiliateId": "surfer",
+  "category": "seo",
+  "pricing": [
+    {
+      "plan": "Essential",
+      "price": 89,
+      "annual": 69,
+      "features": ["30 articles/month", "Content editor", "SERP analyzer", "Audit tool"],
+      "recommended": false
+    },
+    {
+      "plan": "Scale",
+      "price": 129,
+      "annual": 99,
+      "features": ["100 articles/month", "Everything Essential", "Auto-optimize", "API access"],
+      "recommended": true
+    },
+    {
+      "plan": "Enterprise",
+      "price": 0,
+      "features": ["Custom limits", "Dedicated support", "Custom integrations", "White-label"],
+      "recommended": false
+    }
+  ],
+  "features": [
+    "Content editor with real-time scoring",
+    "SERP analyzer",
+    "Content audit tool",
+    "Keyword research",
+    "AI content generation",
+    "NLP term suggestions",
+    "Internal linking suggestions",
+    "Multi-language support",
+    "Google Docs integration",
+    "WordPress plugin"
+  ],
+  "bestFor": ["writers", "agencies"],
+  "useCases": [
+    "SEO content optimization",
+    "Content brief creation",
+    "Existing content audits",
+    "Keyword clustering",
+    "Competitive analysis",
+    "Content strategy planning"
+  ],
+  "rating": 4.4,
+  "pros": [
+    "Data-driven content recommendations",
+    "Real-time content scoring",
+    "Excellent for SEO writers",
+    "Strong integration ecosystem"
+  ],
+  "cons": [
+    "Expensive for solo bloggers",
+    "Can be overly prescriptive",
+    "AI writer quality varies",
+    "Limited to on-page SEO only"
+  ],
+  "lastUpdated": "2026-02-01"
+}
