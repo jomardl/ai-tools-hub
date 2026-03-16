@@ -1,6 +1,7 @@
 "use client";
 
 import { cn } from "@/lib/utils";
+import { trackClick } from "@/lib/affiliates";
 import { ExternalLink } from "lucide-react";
 import { usePathname } from "next/navigation";
 
@@ -26,17 +27,7 @@ export function AffiliateButton({
   const pathname = usePathname();
 
   function handleClick() {
-    if (typeof navigator !== "undefined" && navigator.sendBeacon) {
-      navigator.sendBeacon(
-        "/api/track",
-        JSON.stringify({
-          toolSlug,
-          affiliateId,
-          page: pathname,
-          timestamp: Date.now(),
-        })
-      );
-    }
+    trackClick(toolSlug, affiliateId, pathname);
   }
 
   return (

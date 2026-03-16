@@ -26,9 +26,13 @@ export function ShareButton({ url, title, text, className }: ShareButtonProps) {
   };
 
   async function copyLink() {
-    await navigator.clipboard.writeText(fullUrl);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+    try {
+      await navigator.clipboard.writeText(fullUrl);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard API unavailable (e.g. non-HTTPS context)
+    }
   }
 
   return (

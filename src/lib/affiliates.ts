@@ -24,14 +24,15 @@ export function trackClick(
   page: string
 ): void {
   if (typeof navigator !== "undefined" && navigator.sendBeacon) {
+    const payload = JSON.stringify({
+      toolSlug,
+      affiliateId,
+      page,
+      timestamp: Date.now(),
+    });
     navigator.sendBeacon(
       "/api/track",
-      JSON.stringify({
-        toolSlug,
-        affiliateId,
-        page,
-        timestamp: Date.now(),
-      })
+      new Blob([payload], { type: "application/json" })
     );
   }
 }
